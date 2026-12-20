@@ -1,0 +1,10 @@
+# Before submitting
+
+1. Replace `REPLACE_WITH_YOUR_STUDENT_ID` in `e2e/tests/api/orders.api.spec.ts`.
+2. Run the tests locally before pushing:
+   - Unit: `cd backend && mvn clean test`
+   - Start app in another terminal: `cd backend && mvn spring-boot:run`
+   - API: `cd e2e && npm install && npx playwright install chromium && npx playwright test tests/api`
+3. Fill in `REPORT.md` using your actual test times, observed failures, and GitHub links.
+4. Push at least three meaningful commits. Do not put all work in one commit.
+5. The supplied assignment PDF asks for three pipeline jobs, but your instructor's message says to choose only two test types. This prepared version uses Unit + API and therefore has two CI jobs. Confirm that interpretation with the instructor if needed.
