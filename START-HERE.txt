@@ -1,10 +1,22 @@
 # Before submitting
 
-1. Replace `REPLACE_WITH_YOUR_STUDENT_ID` in `e2e/tests/api/orders.api.spec.ts`.
-2. Run the tests locally before pushing:
-   - Unit: `cd backend && mvn clean test`
-   - Start app in another terminal: `cd backend && mvn spring-boot:run`
-   - API: `cd e2e && npm install && npx playwright install chromium && npx playwright test tests/api`
-3. Fill in `REPORT.md` using your actual test times, observed failures, and GitHub links.
-4. Push at least three meaningful commits. Do not put all work in one commit.
-5. The supplied assignment PDF asks for three pipeline jobs, but your instructor's message says to choose only two test types. This prepared version uses Unit + API and therefore has two CI jobs. Confirm that interpretation with the instructor if needed.
+This prepared project uses the two test types you selected: Unit Testing and API Testing.
+
+1. Replace `REPLACE_WITH_YOUR_STUDENT_ID` in `e2e/tests/api/orders.api.spec.ts` with your real student number. The number is included in the title of the first API test.
+2. Run the unit tests:
+   - `cd backend`
+   - `mvn clean test`
+3. Start the application in a second terminal:
+   - `cd backend`
+   - `mvn spring-boot:run`
+   - The application should use port 8080.
+4. Run the API tests in another terminal:
+   - `cd e2e`
+   - `npm ci`
+   - `npx playwright install chromium`
+   - `npx playwright test tests/api`
+5. Check that the GitHub Actions workflow succeeds after you push the changes.
+6. Complete `REPORT.md` with your actual test timings, actual observed failures, and the real GitHub Actions / pull request links.
+7. Make at least three meaningful commits. Do not put all changes into one commit.
+
+The workflow has two jobs: `unit-tests`, followed by `api-tests`. The API job runs only if the unit job passes.

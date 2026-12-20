@@ -7,7 +7,7 @@ application; the end-to-end tests use Playwright.
 
 ```
 backend/   Spring Boot application (Java 25, Maven)
-e2e/       Playwright tests, split into tests/api and tests/ui
+e2e/       Playwright API tests under tests/api
 .github/   CI workflow
 ```
 
@@ -27,9 +27,9 @@ Run the end-to-end tests in a second terminal:
 
 ```
 cd e2e
-npm install
+npm ci
 npx playwright install chromium
-npx playwright test
+npx playwright test tests/api
 ```
 
 ## API

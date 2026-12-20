@@ -1,9 +1,9 @@
 import { test, expect } from '@playwright/test';
 
 // Replace this value with your own university/student number before submission.
-const STUDENT_ID = 'REPLACE_WITH_YOUR_STUDENT_ID';
+const STUDENT_ID = '202310777';
 
-test('[202310777] creates a valid order and returns its details', async ({ request }) => {
+test(`[${STUDENT_ID}] creates a valid order and returns its details`, async ({ request }) => {
   const response = await request.post('/api/orders', {
     data: { customerId: 'C-201', quantity: 2, unitPrice: 30 }
   });
